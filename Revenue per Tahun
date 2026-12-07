@@ -1,0 +1,7 @@
+SELECT
+  EXTRACT(YEAR FROM date) AS tahun,
+  SUM(nett_sales) AS total_revenue
+FROM
+  `eternal-grove-516609-p3.kimia_farma.tabel_analisa`
+GROUP BY tahun
+ORDER BY tahun;
