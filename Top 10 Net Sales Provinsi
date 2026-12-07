@@ -1,0 +1,8 @@
+SELECT
+  provinsi,
+  SUM(nett_sales) AS total_nett_sales
+FROM
+  `eternal-grove-516609-p3.kimia_farma.tabel_analisa`
+GROUP BY provinsi
+ORDER BY total_nett_sales DESC
+LIMIT 10;
