@@ -1,0 +1,8 @@
+SELECT
+  provinsi,
+  COUNT(DISTINCT transaction_id) AS total_transaksi
+FROM
+  `eternal-grove-516609-p3.kimia_farma.tabel_analisa`
+GROUP BY provinsi
+ORDER BY total_transaksi DESC
+LIMIT 10;
