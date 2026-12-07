@@ -1,0 +1,10 @@
+SELECT
+  COUNT(DISTINCT transaction_id) AS total_transaksi,
+  COUNT(DISTINCT branch_id) AS total_cabang,
+  COUNT(DISTINCT product_id) AS total_produk,
+  COUNT(DISTINCT provinsi) AS total_provinsi,
+  ROUND(SUM(nett_sales), 2) AS total_revenue,
+  ROUND(SUM(nett_profit), 2) AS total_profit,
+  ROUND(AVG(rating_transaksi), 2) AS avg_rating_transaksi
+FROM
+  `eternal-grove-516609-p3.kimia_farma.tabel_analisa`;
